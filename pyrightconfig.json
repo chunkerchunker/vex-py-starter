@@ -1,0 +1,11 @@
+{
+  // Pylance / pyright for code that runs on the Brain. typings/ (scripts/setup.sh) replaces
+  // CPython's standard library with MicroPython's; stubs/ adds vex and the frozen modules.
+  "include": ["main.py"],
+  "typeshedPath": "typings",
+  "stubPath": "typings",
+  "extraPaths": ["stubs"],
+  "pythonVersion": "3.12",
+  "typeCheckingMode": "basic",
+  "reportMissingModuleSource": "none"
+}
