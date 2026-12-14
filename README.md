@@ -7,8 +7,9 @@ A "hello world" Python program for the VEX V5 Brain running the
 
 Open the folder in VS Code, desktop or vscode.dev (this repo in the browser:
 <https://vscode.dev/github/chunkerchunker/vex-py-starter>), and install the recommended extensions
-when asked: Python, Pylance and the
-[vex-py simulator](https://marketplace.visualstudio.com/items?itemName=moshidoshi.vex-py-sim).
+when asked: Python, Pylance, the
+[vex-py simulator](https://marketplace.visualstudio.com/items?itemName=moshidoshi.vex-py-sim) and
+[vex-py Brain Link](https://marketplace.visualstudio.com/items?itemName=moshidoshi.vex-py-brain).
 Nothing else to install: the editor stubs are committed.
 Completion, hover docs and type errors then work for `vex` and the rest of what the Brain offers.
 From the command line: `uvx pyright`.
@@ -26,8 +27,22 @@ From the command line: `uvx pyright`.
 
 ## Run
 
-With the vex-py firmware running on the Brain, over USB (the Brain's *user* port, the second of
-the two):
+With the vex-py firmware running on the Brain, from VS Code: the
+[vex-py Brain Link](https://marketplace.visualstudio.com/items?itemName=moshidoshi.vex-py-brain)
+extension (`moshidoshi.vex-py-brain`, recommended when you open the folder) reaches the Brain
+over WiFi, through vex-py's ESP32 bridge on a smart port, or through vex-py's hostlink on a
+computer with the Brain on USB. Desktop VS Code, or vscode.dev in Chrome or Edge.
+
+1. **VEX: Connect to Brain…**: `192.168.4.1` on the bridge's own WiFi network, `vex-xxxxxx.local`
+   on a network it joined, or `127.0.0.1:5680` for hostlink. On vscode.dev, choose *Allow* when
+   Chrome asks whether vscode.dev may access devices on your local network.
+2. **VEX: Run Current File on Brain** (or the run button in the editor title): uploads this
+   project's changed `.py` files to the SD card, then runs the file. Output and the REPL are in
+   the *VEX Brain* terminal; **VEX: Stop Brain Program** or Ctrl-C there stops it.
+3. **VEX: Upload Project to Brain** copies the project to `/sd`, so `main.py` becomes
+   `/sd/main.py`, which the Brain runs at every start.
+
+Or over USB (the Brain's *user* port, the second of the two):
 
 ```sh
 mpremote connect /dev/cu.usbmodemXXXX run main.py         # run once

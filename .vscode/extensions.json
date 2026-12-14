@@ -1,4 +1,5 @@
 {
   // moshidoshi.vex-py-sim: the simulator (VEX: Simulate Current File).
-  "recommendations": ["ms-python.python", "ms-python.vscode-pylance", "moshidoshi.vex-py-sim"]
+  // moshidoshi.vex-py-brain: a real Brain over WiFi or hostlink (VEX: Run Current File on Brain).
+  "recommendations": ["ms-python.python", "ms-python.vscode-pylance", "moshidoshi.vex-py-sim", "moshidoshi.vex-py-brain"]
 }
