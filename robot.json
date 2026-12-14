@@ -1,0 +1,21 @@
+{
+  "width_mm": 380,
+  "length_mm": 400,
+  "wheel_diameter_mm": 104.8,
+  "net_ratio": "1/24",
+  "wheels": [
+    { "x_mm": -165, "y_mm": 140 },
+    { "x_mm": -165, "y_mm": -140 },
+    { "x_mm": 165, "y_mm": 140 },
+    { "x_mm": 165, "y_mm": -140 }
+  ],
+  "motors": [
+    { "port": 1, "side": "left", "reversed": false },
+    { "port": 2, "side": "left", "reversed": false },
+    { "port": 9, "side": "right", "reversed": true },
+    { "port": 10, "side": "right", "reversed": true }
+  ],
+  "imu_port": 5,
+  "gps_port": null,
+  "start": { "x_mm": 0, "y_mm": -1200, "heading_deg": 0 }
+}
