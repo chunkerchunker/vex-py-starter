@@ -1,5 +1,7 @@
 {
+  // Pylance (completion and type checking against stubs/ and typings/) works on desktop and the
+  // web; the Python extension isn't recommended, as it doesn't work on vscode.dev and isn't needed.
   // moshidoshi.vex-py-sim: the simulator (VEX: Simulate Current File).
   // moshidoshi.vex-py-brain: a real Brain over WiFi or hostlink (VEX: Run Current File on Brain).
-  "recommendations": ["ms-python.python", "ms-python.vscode-pylance", "moshidoshi.vex-py-sim", "moshidoshi.vex-py-brain"]
+  "recommendations": ["ms-python.vscode-pylance", "moshidoshi.vex-py-sim", "moshidoshi.vex-py-brain"]
 }

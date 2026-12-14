@@ -7,7 +7,7 @@ A "hello world" Python program for the VEX V5 Brain running the
 
 Open the folder in VS Code, desktop or vscode.dev (this repo in the browser:
 <https://vscode.dev/github/chunkerchunker/vex-py-starter>), and install the recommended extensions
-when asked: Python, Pylance, the
+when asked: Pylance, the
 [vex-py simulator](https://marketplace.visualstudio.com/items?itemName=moshidoshi.vex-py-sim) and
 [vex-py Brain Link](https://marketplace.visualstudio.com/items?itemName=moshidoshi.vex-py-brain).
 Nothing else to install: the editor stubs are committed.
